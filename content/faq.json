@@ -1,0 +1,44 @@
+[
+  {
+    "id": "faq-1",
+    "category": "Getting Started",
+    "question": "Can I buy or bind a life insurance policy completely online here?",
+    "answer": "No. Coverage cannot be bound, changed, or confirmed via the internet. You can start your quote and compare options online, and then a state-licensed representative will review eligibility with you by phone or video and submit your application with the carrier."
+  },
+  {
+    "id": "faq-2",
+    "category": "Getting Started",
+    "question": "Why work with an independent brokerage instead of a single insurance company?",
+    "answer": "An independent broker represents multiple carriers rather than just one company. Because each insurer prices age, health history, and tobacco use differently, comparing multiple carriers helps you find better eligibility and value without calling ten different offices."
+  },
+  {
+    "id": "faq-3",
+    "category": "Coverage & Cost",
+    "question": "How much life insurance do I actually need?",
+    "answer": "A common starting point is 10–12 times your annual income plus your mortgage and any debts you wouldn't want left behind, minus existing savings or coverage. Use our interactive Coverage Calculator for a personalized range, or speak with an advisor for a 15-minute review."
+  },
+  {
+    "id": "faq-4",
+    "category": "Coverage & Cost",
+    "question": "What is the difference between Term Life and Final Expense?",
+    "answer": "Term life provides larger coverage amounts ($100,000 to $1M+) for a set 10–30 year period—ideal for protecting income or a mortgage. Final expense is a smaller permanent whole life policy ($5,000–$35,000) designed to cover funeral costs, medical bills, and end-of-life expenses."
+  },
+  {
+    "id": "faq-5",
+    "category": "Underwriting",
+    "question": "Will I have to take a medical exam?",
+    "answer": "Not always. Many final expense and accelerated-underwriting term policies require no medical exam—only health questions and prescription/motor-vehicle checks. Larger term or permanent policies for certain ages or health histories may still use a quick paramedical exam."
+  },
+  {
+    "id": "faq-6",
+    "category": "Underwriting",
+    "question": "Can I qualify if I have diabetes, high blood pressure, or another health condition?",
+    "answer": "Often yes. Well-managed conditions like high blood pressure or type 2 diabetes frequently qualify for standard or simplified-issue coverage depending on the carrier. That is one of the biggest reasons we compare multiple insurers."
+  },
+  {
+    "id": "faq-7",
+    "category": "Process & Privacy",
+    "question": "Do I need to enter my Social Security Number to get a quote?",
+    "answer": "Never on our website. Our quote form only asks for basic age, health tier, coverage amount, and contact preferences. Sensitive details are only collected later by a licensed representative during an official carrier application."
+  }
+]

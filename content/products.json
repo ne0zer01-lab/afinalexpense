@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "term",
+    "name": "Term Life Insurance",
+    "shortName": "Term Life",
+    "icon": "ShieldCheck",
+    "oneLiner": "Affordable protection for 10, 20, or 30 years to cover your mortgage, income, and raising kids.",
+    "plainDefinition": "Term life insurance covers you for a set number of years—typically 10, 15, 20, or 30 years. If you pass away during that term, your beneficiaries receive a tax-free death benefit. Once the term ends, coverage expires unless you renew or convert it.",
+    "whoItsFor": [
+      "Young families protecting a household income while children grow up",
+      "Homeowners who want the mortgage paid off if the breadwinner passes away",
+      "Business owners covering a loan or buy-sell agreement for a fixed period"
+    ],
+    "pros": [
+      "Highest coverage amount per dollar spent",
+      "Fixed monthly premiums for the entire level term",
+      "Often convertible to permanent coverage without a new medical exam"
+    ],
+    "cons": [
+      "Coverage ends when the term expires (or renews at a much higher rate)",
+      "Does not build cash value"
+    ],
+    "illustrativeCost": {
+      "label": "Illustrative examples only — actual rates depend on age, health, carrier, and underwriting",
+      "examples": [
+        { "profile": "Age 30, healthy non-tobacco, $500,000 / 20-year term", "range": "$20–$32 / month (illustrative)" },
+        { "profile": "Age 40, healthy non-tobacco, $500,000 / 20-year term", "range": "$34–$55 / month (illustrative)" },
+        { "profile": "Age 50, healthy non-tobacco, $250,000 / 20-year term", "range": "$55–$90 / month (illustrative)" }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What happens if I outlive my term life policy?",
+        "a": "The level-rate period ends. Many policies allow you to convert to a permanent policy before the conversion deadline, or renew annually at a higher age-based rate."
+      },
+      {
+        "q": "Can term life cover my mortgage?",
+        "a": "Yes. Many families match a 20- or 30-year term policy to their mortgage length so the home can be paid off in full."
+      }
+    ],
+    "relatedArticleSlugs": ["term-vs-whole-life-insurance", "how-much-life-insurance-do-you-need", "life-insurance-for-new-parents"]
+  },
+  {
+    "slug": "whole",
+    "name": "Whole Life Insurance",
+    "shortName": "Whole Life",
+    "icon": "Landmark",
+    "oneLiner": "Lifelong coverage with locked-in premiums and guaranteed cash value growth.",
+    "plainDefinition": "Whole life insurance is permanent coverage designed to last your entire lifetime as long as premiums are paid. Your monthly rate never increases, the death benefit is guaranteed, and a portion of each payment builds tax-deferred cash value.",
+    "whoItsFor": [
+      "People who want permanent coverage that never expires",
+      "Parents or grandparents setting up lifelong coverage or estate liquidity",
+      "High-certainty planners who value fixed premiums and guaranteed cash value"
+    ],
+    "pros": [
+      "Coverage never expires as long as premiums are paid",
+      "Premiums are locked in for life",
+      "Builds guaranteed cash value you can borrow against if needed"
+    ],
+    "cons": [
+      "Significantly higher monthly cost than term life for the same death benefit",
+      "Cash value grows slowly in the early years"
+    ],
+    "illustrativeCost": {
+      "label": "Illustrative examples only — actual rates depend on age, health, carrier, and underwriting",
+      "examples": [
+        { "profile": "Age 35, non-tobacco, $100,000 whole life", "range": "$95–$145 / month (illustrative)" },
+        { "profile": "Age 50, non-tobacco, $100,000 whole life", "range": "$180–$260 / month (illustrative)" }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I access the cash value while I'm alive?",
+        "a": "Yes, through a policy loan or withdrawal, though unpaid loans and interest reduce the death benefit paid to your beneficiaries."
+      },
+      {
+        "q": "Is whole life better than term life?",
+        "a": "Neither is universally better—term is built for temporary high-coverage needs like income replacement, while whole life is built for permanent needs like final expenses or estate planning."
+      }
+    ],
+    "relatedArticleSlugs": ["term-vs-whole-life-insurance", "what-affects-life-insurance-premiums", "life-insurance-riders-explained"]
+  },
+  {
+    "slug": "universal",
+    "name": "Universal Life Insurance",
+    "shortName": "Universal Life",
+    "icon": "SlidersHorizontal",
+    "oneLiner": "Flexible permanent coverage that lets you adjust premiums and death benefit over time.",
+    "plainDefinition": "Universal life (UL) is permanent life insurance with built-in flexibility. Depending on the policy type (Guaranteed UL, Indexed UL, or Traditional UL), you can adjust your premium payments or death benefit within policy limits while building cash value.",
+    "whoItsFor": [
+      "Buyers who want lifelong coverage at a lower cost than traditional whole life (especially Guaranteed UL)",
+      "Business owners or variable-income earners who value flexible premium schedules",
+      "Estate planners seeking permanent protection without paying for high early cash value"
+    ],
+    "pros": [
+      "Flexible premium payments and adjustable death benefit",
+      "Guaranteed Universal Life (GUL) can offer affordable lifelong coverage",
+      "Potential for tax-deferred cash value growth"
+    ],
+    "cons": [
+      "More complex than term or whole life; requires periodic policy reviews",
+      "Underfunding a policy can cause it to lapse later in life if not monitored"
+    ],
+    "illustrativeCost": {
+      "label": "Illustrative examples only — actual rates depend on age, health, carrier, and underwriting",
+      "examples": [
+        { "profile": "Age 45, non-tobacco, $250,000 Guaranteed UL", "range": "$165–$240 / month (illustrative)" },
+        { "profile": "Age 55, non-tobacco, $250,000 Guaranteed UL", "range": "$270–$390 / month (illustrative)" }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What is Guaranteed Universal Life (GUL)?",
+        "a": "GUL focuses on locking in a permanent death benefit to age 90, 100, or 121 at a lower cost than whole life, with minimal cash value."
+      },
+      {
+        "q": "Do universal life policies require monitoring?",
+        "a": "Yes, especially indexed or traditional UL policies. We review in-force illustrations with clients periodically so there are no surprises."
+      }
+    ],
+    "relatedArticleSlugs": ["how-to-compare-life-insurance-carriers", "life-insurance-riders-explained", "term-vs-whole-life-insurance"]
+  },
+  {
+    "slug": "final-expense",
+    "name": "Final Expense Insurance",
+    "shortName": "Final Expense",
+    "icon": "HeartHandshake",
+    "oneLiner": "Smaller whole life policies ($5,000–$35,000) designed to cover funeral costs and medical bills.",
+    "plainDefinition": "Final expense insurance (often called burial insurance) is a simplified whole life policy with smaller coverage amounts—usually $5,000 to $35,000. It typically requires no medical exam, just health questions, and is meant to keep end-of-life bills off your family's shoulders.",
+    "whoItsFor": [
+      "Adults ages 50–85 who want to cover funeral, cremation, and final medical bills",
+      "Seniors whose workplace life insurance ended at retirement",
+      "Anyone with mild-to-moderate health conditions who wants simple simplified-issue approval"
+    ],
+    "pros": [
+      "No medical exam required—usually just a short health questionnaire",
+      "Rates never increase and coverage never expires",
+      "Fast underwriting decisions, often within days"
+    ],
+    "cons": [
+      "Higher cost per $1,000 of coverage compared to fully underwritten term",
+      "Lower coverage caps (typically up to $35,000 or $50,000)"
+    ],
+    "illustrativeCost": {
+      "label": "Illustrative examples only — actual rates depend on age, health, carrier, and underwriting",
+      "examples": [
+        { "profile": "Age 60, non-tobacco, $15,000 final expense", "range": "$45–$75 / month (illustrative)" },
+        { "profile": "Age 70, non-tobacco, $15,000 final expense", "range": "$75–$120 / month (illustrative)" }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the payout have to go to a funeral home?",
+        "a": "No. Your beneficiary receives the tax-free check and can use it for funeral costs, remaining medical bills, credit cards, or anything else needed."
+      },
+      {
+        "q": "Is there a waiting period?",
+        "a": "If you qualify for a 'level' plan through health questions, full coverage starts on day one. Graded or guaranteed-issue plans have a 2-year waiting period for natural causes."
+      }
+    ],
+    "relatedArticleSlugs": ["final-expense-insurance-basics", "medical-exams-explained", "what-affects-life-insurance-premiums"]
+  },
+  {
+    "slug": "guaranteed-issue",
+    "name": "Guaranteed Issue Life Insurance",
+    "shortName": "Guaranteed Issue",
+    "icon": "FileCheck2",
+    "oneLiner": "No-health-question coverage for serious medical histories—with an honest look at waiting periods.",
+    "plainDefinition": "Guaranteed issue life insurance accepts applicants within a set age range (typically 50–85) without medical exams or health questions. Because the insurer takes on unknown health risks, these policies carry higher premiums per dollar of coverage and include a 2-year graded waiting period.",
+    "whoItsFor": [
+      "Applicants with serious health conditions who have been declined for simplified-issue final expense",
+      "Individuals who want a small, guaranteed safety net when other underwriting options aren't available"
+    ],
+    "pros": [
+      "No medical exam and no health questions",
+      "Cannot be declined due to health history within the eligible age window",
+      "Fixed monthly premiums for life"
+    ],
+    "cons": [
+      "2-year graded benefit period: if death from natural causes occurs in years 1–2, beneficiaries usually receive premiums paid plus interest (often 10%) rather than the full face amount",
+      "Most expensive option per $1,000 of coverage",
+      "Usually capped around $20,000–$25,000"
+    ],
+    "illustrativeCost": {
+      "label": "Illustrative examples only — actual rates depend on age, state, and carrier",
+      "examples": [
+        { "profile": "Age 65, $10,000 guaranteed issue", "range": "$55–$85 / month (illustrative)" },
+        { "profile": "Age 75, $10,000 guaranteed issue", "range": "$90–$135 / month (illustrative)" }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Should I start with Guaranteed Issue?",
+        "a": "Usually no—always check first if you qualify for a simplified-issue level plan, which offers immediate day-one coverage at a lower monthly rate. Guaranteed issue is a smart backup when health history rules out other plans."
+      },
+      {
+        "q": "What if an accident happens during the 2-year waiting period?",
+        "a": "Most guaranteed issue policies pay the full death benefit from day one for accidental death, while natural-cause deaths in the first two years return premiums paid plus interest."
+      }
+    ],
+    "relatedArticleSlugs": ["final-expense-insurance-basics", "medical-exams-explained", "how-to-compare-life-insurance-carriers"]
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "name": "Jordan Rivera",
+  "title": "Principal Advisor & Licensed Insurance Broker",
+  "credentials": "CLU®, ChFC® (PLACEHOLDER)",
+  "yearsExperience": 11,
+  "photo": "/images/advisor-placeholder.svg",
+  "photoAlt": "PLACEHOLDER: Portrait headshot of lead advisor Jordan Rivera",
+  "personalLine": "When I'm not helping West Texas families compare coverage, you'll find me coaching youth baseball and smoking brisket on Saturday afternoons.",
+  "shortBio": "I started this independent brokerage so families in Midland and across West Texas could get straight answers about life insurance without high-pressure sales calls.",
+  "fullStory": [
+    "Most people put off buying life insurance because the process feels confusing, pushy, or full of fine print. My goal is the opposite: explain how each policy actually works in plain English, compare options from multiple A-rated carriers side by side, and let you decide at your own pace.",
+    "As an independent broker, I don't work for a single insurance company. If one carrier charges too much for a specific health history or age bracket, we look at another. That independence matters most for families protecting a mortgage, new parents replacing income, and seniors looking for straightforward final expense protection.",
+    "Whether we meet in our Midland office, talk over the phone, or connect by video, you'll always speak directly with a licensed advisor who knows your name and your policy."
+  ],
+  "philosophy": [
+    {
+      "title": "Education before quotes",
+      "description": "You should understand why a 20-year term or a small final expense whole life policy fits your budget before anyone asks you to sign."
+    },
+    {
+      "title": "Multi-carrier shopping",
+      "description": "Different carriers underwrite health, tobacco, and age differently. Comparing multiple insurers helps avoid unnecessary declines or overpaying."
+    },
+    {
+      "title": "No-pressure follow-up",
+      "description": "We send clear written comparisons and give you time to talk it over with your family."
+    }
+  ],
+  "communityInvolvement": [
+    "Midland Chamber of Commerce Member (PLACEHOLDER)",
+    "Permian Basin Youth Sports Volunteer Coach (PLACEHOLDER)",
+    "Annual Senior Estate & Final Expense Workshop Host (PLACEHOLDER)"
+  ],
+  "languages": ["English", "Spanish"],
+  "licensedStates": ["TX", "NM", "OK"],
+  "videoPlaceholder": {
+    "title": "Meet Jordan: 90-Second Introduction (PLACEHOLDER)",
+    "caption": "Replace this placeholder block with a recorded 60-90 second welcome video from the agency owner."
+  },
+  "isSample": true
+}

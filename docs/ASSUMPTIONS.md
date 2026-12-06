@@ -1,0 +1,7 @@
+# Build Assumptions
+
+1. **Agency Location & Seed Context:** Seeded `site.json` with `John William Brokerage` and the `1412 Mockingbird Ln, Unit M208, Midland, TX 79705` address and `Monday - Friday, 9:00 AM - 5:00 PM` hours from the user's existing Weebly site, while using `555-01xx` placeholder phone numbers and `isSample: true` flags for placeholder advisor/agent/review records per Section 8.
+2. **Next.js 16 Compatibility:** Used `marked` + `gray-matter` to render `/content/articles/*.mdx` safely on the server without React 19 peer-dependency conflicts, and wrapped `useSearchParams()` in `<Suspense>` on `/get-a-quote`.
+3. **Lead Storage:** `/api/lead` writes submissions to `/data/leads.json` in local/Node environments (ignored from git) and optionally forwards to `LEAD_WEBHOOK_URL` when configured. In serverless read-only environments (e.g. Vercel), configure `LEAD_WEBHOOK_URL` so leads are delivered to your CRM/Zapier.
+4. **Placeholder Assets:** Created local SVG placeholders (`/public/images/advisor-placeholder.svg`, `/public/images/guide-cover-placeholder.svg`) and a valid placeholder PDF (`/public/downloads/life-insurance-buyers-guide.pdf`) so no copyrighted images are hotlinked.
+5. **Sample Content Toggle:** `SHOW_SAMPLE_CONTENT` defaults to `true` in local development so reviewers can see the full layout, and hides all `isSample: true` reviews and agents when set to `false`.

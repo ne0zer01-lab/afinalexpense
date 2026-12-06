@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" role="img" aria-label="PLACEHOLDER: Life Insurance Buyer's Guide cover">
+  <rect width="360" height="460" rx="12" fill="#1F3A5F" />
+  <rect x="24" y="24" width="312" height="412" rx="8" fill="none" stroke="#B8923A" stroke-width="2" />
+  <text x="44" y="84" fill="#B8923A" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="2">FREE BUYER'S GUIDE</text>
+  <text x="44" y="140" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="700">Life Insurance</text>
+  <text x="44" y="176" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="700">Explained Clearly</text>
+  <line x1="44" y1="204" x2="140" y2="204" stroke="#B8923A" stroke-width="3" />
+  <text x="44" y="244" fill="#E8EEF5" font-family="sans-serif" font-size="14">Term vs. Whole vs. Final Expense</text>
+  <text x="44" y="268" fill="#E8EEF5" font-family="sans-serif" font-size="14">Questions to ask before you apply</text>
+  <rect x="44" y="346" width="272" height="56" rx="6" fill="#2B4C7E" />
+  <text x="180" y="378" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">PLACEHOLDER PDF COVER</text>
+</svg>

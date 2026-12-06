@@ -1,0 +1,85 @@
+{
+  "agencyName": "John William Brokerage",
+  "tagline": "Independent Life Insurance & Final Expense Guidance",
+  "city": "Midland",
+  "state": "Texas",
+  "stateAbbr": "TX",
+  "phone": "(806) 420-9337",
+  "phoneHref": "tel:+18064209337",
+  "email": "johnwilliamgroup@gmail.com",
+  "address": {
+    "line1": "1412 Mockingbird Ln",
+    "line2": "Unit M208",
+    "city": "Midland",
+    "state": "TX",
+    "zip": "79705",
+    "landmarkDirections": "Located just off N. Garfield St. near Mockingbird Heights, two blocks south of Loop 250.",
+    "directionsUrl": "https://maps.google.com/?q=1412+Mockingbird+Ln+Unit+M208+Midland+TX+79705"
+  },
+  "hours": {
+    "regular": "Monday - Friday, 9:00 AM - 5:00 PM CT",
+    "extended": "Evenings and weekends by appointment"
+  },
+  "languages": ["English", "Spanish"],
+  "yearFounded": 2022,
+  "carriersCount": 14,
+  "licensedStates": ["TX", "NM", "OK"],
+  "licenses": [
+    {
+      "state": "TX",
+      "licenseNumber": "TX-LIC-0000000 (PLACEHOLDER)",
+      "isSample": true
+    },
+    {
+      "state": "NM",
+      "licenseNumber": "NM-LIC-0000000 (PLACEHOLDER)",
+      "isSample": true
+    },
+    {
+      "state": "OK",
+      "licenseNumber": "OK-LIC-0000000 (PLACEHOLDER)",
+      "isSample": true
+    }
+  ],
+  "bookingUrl": "https://calendly.com/placeholder-advisor/15min",
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com",
+    "facebook": "https://www.facebook.com"
+  },
+  "existingClientLinks": [
+    {
+      "title": "File a Life Insurance Claim",
+      "description": "Start a beneficiary claim or request claim forms with carrier guidance.",
+      "href": "#claim-support",
+      "carrierNote": "Placeholder carrier portal link — configure per carrier in /content/site.json",
+      "isSample": true
+    },
+    {
+      "title": "Make a Premium Payment",
+      "description": "Access billing portals or update your bank draft / payment method.",
+      "href": "#billing-portal",
+      "carrierNote": "Placeholder billing portal link — configure per carrier in /content/site.json",
+      "isSample": true
+    },
+    {
+      "title": "Request a Policy Change",
+      "description": "Update beneficiaries, mailing address, or request a coverage review.",
+      "href": "/contact?topic=policy-change",
+      "carrierNote": "Direct agency service request",
+      "isSample": false
+    },
+    {
+      "title": "Contact My Advisor Directly",
+      "description": "Speak with our Midland office during business hours or schedule a call.",
+      "href": "/contact",
+      "carrierNote": "Direct agency support",
+      "isSample": false
+    }
+  ],
+  "disclosures": {
+    "cannotBind": "Coverage cannot be bound, changed, or confirmed via the internet. You must speak directly with a licensed representative.",
+    "notACarrier": "John William Brokerage is an independent insurance brokerage, not an insurance carrier. Policy terms, underwriting, and claims are governed by the issuing carrier.",
+    "carrierNeutral": "We represent multiple independent life insurance carriers and compare options based on your goals and eligibility."
+  },
+  "isSample": true
+}
